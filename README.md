@@ -71,4 +71,10 @@ The expected outcome is a functional cloud-based analytics platform where access
 
 **Project Type:** M.Tech Dissertation  
 **Domain:** Cloud Computing and Data Security  
-**Platform
+**Platform:** Microsoft Azure  
+**Primary Technologies:** Azure Databricks and Microsoft Entra ID
+
+## Author
+Jameela Fathima M
+M.Tech Software Systems  
+BITS Pilani – Work Integrated Learning Programme (WILP)
