@@ -5,12 +5,20 @@
 			"referenceName": "ls_github",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"load_flag": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "DelimitedText",
 		"typeProperties": {
 			"location": {
 				"type": "HttpServerLocation",
-				"relativeUrl": "JameelafathimaM/Azure-Databricks-RBAC-Platform/refs/heads/main/Source/SalesData.csv"
+				"relativeUrl": {
+					"value": "JameelafathimaM/Azure-Databricks-RBAC-Platform/refs/heads/main/Source/@{dataset().load_flag}",
+					"type": "Expression"
+				}
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
